@@ -1,0 +1,6 @@
+---
+blank_issues_enabled: false
+contact_links:
+  - name: Azure Key Vault documentation
+    url: https://learn.microsoft.com/en-us/azure/key-vault/general/overview
+    about: Questions about Key Vault itself, rather than this module.
